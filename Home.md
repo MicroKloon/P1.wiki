@@ -17,4 +17,4 @@ Gaandeweg kreeg ik last van function creep en nu kan de module ook nog het volge
 ### [Wat kan de module](wat)
 De module is dus een combinatie van zowel de P1 functionaliteit als de watermeter. Ze zijn beide puls gebaseerd en worden door https://www.home-assistant.io/docs/energy/electricity-grid/ geacepteert en weergegeven. Door deze basis intergratie kunnen de gegevens door willekeurig elke energy card worden getoond.
 ### [Hoe kan je er een kopen](hoe)
-### [Waar is de module op gebaseerd](#gebaseerd)
+### [Waar is de module op gebaseerd](gebaseerd)
