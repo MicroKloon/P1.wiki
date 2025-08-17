@@ -3,7 +3,7 @@ Al een tijd ergerde ik me eraan dat om de gegevens van de P1 'smart meter' uit t
 Het uitlezen van de meter ging via een P1 USB seriële koppeling. Deze USB kabel was ook de reden dat de pc fysiek in de buurt van de meter moest staan.
 Pasgeleden werd de meter door de leverancier vervangen en dat was een mooi moment om eens opnieuw te bekijken of ik niet iets anders kon verzinnen.
 
-Eisen waren als volgt:
+[Eisen](eisen) waren als volgt:
 * [draadloos](eisen)
 * geintegreerd in Home Assistant
 * gas meter uitlezen integratie
