@@ -5,10 +5,10 @@ Pasgeleden werd de meter door de leverancier vervangen en dat was een mooi momen
 
 [Functionele eisen](eisen) waren als volgt:
 * [draadloos](eisen#draadloos)
-* geintegreerd in Home Assistant
-* gas meter uitlezen integratie
-* combineren met uitlezen watermeter
-* ESPHome gebaseerd
+* [geintegreerd in Home Assistant](eisen#integratie-home-assistant)
+* [gas meter uitlezen integratie](eisen#gas-meter-uitlezen-integratie)
+* [combineren met uitlezen watermeter](eisen#combineren-met-uitlezen-watermeter)
+* [ESPHome gebaseerd](eisen#esphome-gebaseerd)
 
 Gaandeweg kreeg ik last van function creep en nu kan de module ook nog het volgende:
 * simpel display met overzichten op knopdruk
