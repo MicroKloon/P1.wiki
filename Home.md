@@ -4,7 +4,7 @@ Het uitlezen van de meter ging via een P1 USB seriële koppeling. Deze USB kabel
 Pasgeleden werd de meter door de leverancier vervangen en dat was een mooi moment om eens opnieuw te bekijken of ik niet iets anders kon verzinnen.
 
 [Functionele eisen](eisen) waren als volgt:
-* [draadloos](eisen)
+* [draadloos](eisen#draadloos)
 * geintegreerd in Home Assistant
 * gas meter uitlezen integratie
 * combineren met uitlezen watermeter
